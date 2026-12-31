@@ -1,0 +1,7 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sre-demo-api
+  namespace: sre-lab
+spec:
+  replicas: 2
